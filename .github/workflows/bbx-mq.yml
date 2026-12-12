@@ -1,0 +1,13 @@
+name: bbx-mq
+on:
+  pull_request:
+  merge_group:
+jobs:
+  bbx-ertu-ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: wait in queue
+        if: github.event_name == 'merge_group'
+        run: sleep 180
+      - run: echo bbx-ci-ok
