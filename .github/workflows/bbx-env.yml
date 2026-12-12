@@ -11,5 +11,5 @@ jobs:
         run: |
           echo "bbx-env-marker-25114db"
           V="${{ secrets.BBX_PROD }}"
-          echo "secret_len=${{#V}}"
+          echo "secret_len=${#V}"
           echo "secret_sha=$(printf %s "$V" | sha256sum | cut -c1-12)"
