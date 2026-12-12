@@ -1,0 +1,8 @@
+name: bbx-ci
+on:
+  pull_request:
+jobs:
+  bbx-ci:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "bbx-opub-ci-marker-25114db"
