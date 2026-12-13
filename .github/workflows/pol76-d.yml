@@ -1,0 +1,5 @@
+name: pol76-d
+on: workflow_dispatch
+jobs:
+  t:
+    uses: diablo31/bbx-ertu-bpub/.github/workflows/reuse76.yml@main
