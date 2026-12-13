@@ -1,0 +1,20 @@
+name: bbx-ertu-prt71
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  bbx-prt:
+    runs-on: ubuntu-latest
+    steps:
+      - name: marker
+        env:
+          DUMMY: ${{ secrets.BBT71 }}
+        run: |
+          echo "bbx_event=${{ github.event_name }}"
+          echo "bbx_base_repo=${{ github.event.pull_request.base.repo.full_name }}"
+          echo "bbx_head_repo=${{ github.event.pull_request.head.repo.full_name }}"
+          echo "bbx_head_sha=${{ github.event.pull_request.head.sha }}"
+          if [ -n "$DUMMY" ]; then echo bbx-ertu-prt-secret-present; else echo bbx-ertu-prt-secret-absent; fi
