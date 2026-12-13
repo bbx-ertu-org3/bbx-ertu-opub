@@ -1,0 +1,9 @@
+name: bbx-env78-review
+on:
+  workflow_dispatch:
+jobs:
+  gated:
+    runs-on: ubuntu-latest
+    environment: bbx-ertu-rev78b
+    steps:
+      - run: echo env78-gated
