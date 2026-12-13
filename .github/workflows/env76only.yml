@@ -1,0 +1,8 @@
+name: env76only
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    environment: bbx-ertu-env76
+    steps:
+      - run: echo "only-branch"
