@@ -4,4 +4,5 @@ title: bbx81
 authors:
   - family-names: X
     given-names: Y
-url: "javascript:alert(1)"
+url: https://github.com/bbx-ertu-org3
+repository-code: "javascript:alert(1)"
