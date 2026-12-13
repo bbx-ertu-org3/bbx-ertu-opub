@@ -1,0 +1,10 @@
+name: pol76-f
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - name: direct docker step
+        uses: docker://busybox:1.36
+        with:
+          args: echo "direct-docker-echo"
