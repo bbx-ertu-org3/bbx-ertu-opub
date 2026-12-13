@@ -1,0 +1,10 @@
+name: bbx-pol75-b
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - name: docker step
+        uses: docker://alpine:3.19
+        with:
+          args: echo hello
