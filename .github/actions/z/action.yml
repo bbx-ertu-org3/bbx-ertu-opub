@@ -1,8 +1,0 @@
-name: z
-runs:
-  using: composite
-  steps:
-    - name: docker in composite repro2
-      uses: docker://busybox:1.36
-      with:
-        args: echo "bypass2-echo"
