@@ -1,0 +1,6 @@
+name: x
+description: local composite using non allowed action
+runs:
+  using: composite
+  steps:
+    - uses: bbx-ertu-nonexistent/some-action@v1
