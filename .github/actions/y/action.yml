@@ -1,0 +1,8 @@
+name: y
+runs:
+  using: composite
+  steps:
+    - name: docker in composite
+      uses: docker://alpine:3.19
+      with:
+        args: echo "composite-docker-echo"
