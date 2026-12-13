@@ -1,8 +1,0 @@
-name: bbx-env75
-on: workflow_dispatch
-jobs:
-  t:
-    runs-on: ubuntu-latest
-    environment: bbx-ertu-env75
-    steps:
-      - run: echo "no-secret"
