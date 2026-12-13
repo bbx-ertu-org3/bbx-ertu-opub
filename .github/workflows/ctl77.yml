@@ -1,0 +1,7 @@
+name: ctl77
+on: workflow_dispatch
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: docker run --rm alpine:3.19 echo ctl77-run-docker
