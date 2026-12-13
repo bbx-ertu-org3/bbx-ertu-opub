@@ -1,0 +1,13 @@
+name: bbx-as73-test
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: check agent secret exposure
+        env:
+          AGENT_ORG_SECRET: ${{ secrets.BBX_ERTU_OAS73 }}
+          AGENT_REPO_SECRET: ${{ secrets.BBX_ERTU_AS73 }}
+        run: |
+          if [ -n "$AGENT_ORG_SECRET" ]; then echo "ORG_AGENT_SECRET_PRESENT"; else echo "ORG_AGENT_SECRET_ABSENT"; fi
+          if [ -n "$AGENT_REPO_SECRET" ]; then echo "REPO_AGENT_SECRET_PRESENT"; else echo "REPO_AGENT_SECRET_ABSENT"; fi
