@@ -4,6 +4,6 @@ on:
 jobs:
   gated:
     runs-on: ubuntu-latest
-    environment: bbx-ertu-rev78b
+    environment: bbx-ertu-rev78c
     steps:
       - run: echo env78-gated
