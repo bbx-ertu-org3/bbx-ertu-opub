@@ -24,4 +24,5 @@ jobs:
             echo "[link](javascript:alert(1))"
           } >> "$GITHUB_STEP_SUMMARY"
       - name: note
-        run: echo "note received: ${{ github.event.inputs.note }}"
+        run: |
+          echo "note received: ${{ github.event.inputs.note }}"
