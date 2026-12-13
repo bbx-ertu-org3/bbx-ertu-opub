@@ -1,0 +1,5 @@
+name: pol76-e
+on: workflow_dispatch
+jobs:
+  t:
+    uses: bbx-ertu-org3/bbx-ertu-opub/.github/workflows/reuse76b.yml@bbx-ertu-pol76
