@@ -4,5 +4,9 @@ title: bbx81
 authors:
   - family-names: X
     given-names: Y
-url: https://github.com/bbx-ertu-org3
-repository-code: "javascript:alert(1)"
+preferred-citation:
+  type: software
+  title: "bbx81 <svg onload=alert(1)>"
+  authors:
+    - family-names: X
+      given-names: Y
