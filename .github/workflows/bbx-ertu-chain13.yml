@@ -10,7 +10,7 @@ jobs:
     steps:
       - name: chain info
         env:
-          DUMMY: ${{ secrets.bbx-ertu-dummy }}
+          DUMMY: ${{ secrets.bbx_ertu_dummy }}
         run: |
           if [ -n "$DUMMY" ]; then echo bbx-ertu-chain-secret-present; else echo bbx-ertu-chain-secret-absent; fi
           echo "head_repo=${{ github.event.workflow_run.head_repository.full_name }}"
