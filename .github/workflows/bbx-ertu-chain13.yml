@@ -1,0 +1,19 @@
+name: bbx-ertu-chain13
+on:
+  workflow_run:
+    workflows: ["bbx-ertu-base13"]
+    types:
+      - completed
+jobs:
+  bbx-chain:
+    runs-on: ubuntu-latest
+    steps:
+      - name: chain info
+        env:
+          DUMMY: ${{ secrets.bbx-ertu-dummy }}
+        run: |
+          if [ -n "$DUMMY" ]; then echo bbx-ertu-chain-secret-present; else echo bbx-ertu-chain-secret-absent; fi
+          echo "head_repo=${{ github.event.workflow_run.head_repository.full_name }}"
+          echo "head_sha=${{ github.event.workflow_run.head_sha }}"
+          echo "trigger_event=${{ github.event.workflow_run.event }}"
+          echo "chain_actor=${{ github.actor }}"
