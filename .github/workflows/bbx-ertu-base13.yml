@@ -7,7 +7,7 @@ jobs:
     steps:
       - name: secret check
         env:
-          DUMMY: ${{ secrets.bbx-ertu-dummy }}
+          DUMMY: ${{ secrets.bbx_ertu_dummy }}
         run: |
           if [ -n "$DUMMY" ]; then echo bbx-ertu-base-secret-present; else echo bbx-ertu-base-secret-absent; fi
           echo "base_event=${{ github.event_name }}"
