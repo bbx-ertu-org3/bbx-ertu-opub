@@ -1,0 +1,10 @@
+name: bbx105-cc
+on: workflow_dispatch
+concurrency:
+  group: bbx105-cc
+  cancel-in-progress: false
+jobs:
+  hold:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 60
