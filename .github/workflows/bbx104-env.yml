@@ -1,0 +1,11 @@
+name: bbx104-env
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  wait:
+    runs-on: ubuntu-latest
+    environment: bbx104-env
+    steps:
+      - name: echo ok
+        run: echo ok
