@@ -1,0 +1,8 @@
+name: bbx105-env
+on: workflow_dispatch
+jobs:
+  gated:
+    runs-on: ubuntu-latest
+    environment: bbx105-env
+    steps:
+      - run: echo "BBX105_GATE_PASSED=${{ vars.BBX105_MARK }}"
