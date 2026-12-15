@@ -1,0 +1,18 @@
+name: bbx107-attest
+on: workflow_dispatch
+permissions:
+  id-token: write
+  attestations: write
+  contents: read
+jobs:
+  attest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: create dummy artifact
+        run: |
+          printf 'BBX107-ATTEST\n' > bbx107.bin
+          sha256sum bbx107.bin
+      - name: attest
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: bbx107.bin
