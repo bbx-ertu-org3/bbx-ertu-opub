@@ -1,0 +1,17 @@
+name: QE121 issue form
+description: QE121 issue form for chooser and API testing
+title: "QE121-FORM: "
+labels: ["bug"]
+assignees: ["ertugrulphp"]
+type: "Task"
+body:
+  - type: markdown
+    attributes:
+      value: "QE121-FORM-MD"
+  - type: textarea
+    id: qe121_details
+    attributes:
+      label: QE121 Details
+      description: QE121 details field for template testing
+    validations:
+      required: false
