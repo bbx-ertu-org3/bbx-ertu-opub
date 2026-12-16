@@ -1,0 +1,38 @@
+name: QE120 Issue Form
+description: QE120 test issue form for template meta keys.
+title: "QE120-FORM "
+labels: ["bug", "QE120-NOLABEL"]
+assignees:
+  - ertugrulphp
+type: Task
+projects: ["ertugrulphp/8"]
+hidden: true
+private: true
+body:
+  - type: markdown
+    attributes:
+      value: |
+        QE120-MD markdown block for the QE120 issue form test. This block is display-only guidance.
+  - type: textarea
+    id: details
+    attributes:
+      label: QE120 Details
+      description: Describe the QE120 form test.
+      placeholder: QE120-DETAILS
+    validations:
+      required: true
+  - type: upload
+    id: screenshots
+    attributes:
+      label: QE120 Upload
+      description: Attach a small PNG for the QE120 upload field test.
+    validations:
+      required: false
+  - type: input
+    id: contact
+    attributes:
+      label: QE120 Contact
+      description: QE120 text input answer field.
+      placeholder: QE120-CONTACT
+    validations:
+      required: false
