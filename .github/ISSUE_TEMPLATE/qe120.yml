@@ -6,8 +6,6 @@ assignees:
   - ertugrulphp
 type: Task
 projects: ["ertugrulphp/8"]
-hidden: true
-private: true
 body:
   - type: markdown
     attributes:
