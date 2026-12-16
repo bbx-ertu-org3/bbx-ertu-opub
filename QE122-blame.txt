@@ -1,4 +1,0 @@
-QE122 blame alpha line one
-QE122 blame bravo line two EDIT-C2
-QE122 blame charlie line three
-QE122 blame delta line four
