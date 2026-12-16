@@ -1,3 +1,0 @@
-QE123-CS-OPUB-9Q2W6E
-qe123 cs phrase alpha opub
-def qe123_cs_symbol_opub(): return "QE123-CS-SYM-OPUB"
