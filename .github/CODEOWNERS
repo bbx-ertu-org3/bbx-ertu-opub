@@ -1,0 +1,5 @@
+# QE121-CO-OPUB .github placement/precedence test (baseline root CODEOWNERS exists)
+*.txt @ertugrulphp
+QE121-CO-OPUB.js @bbx-ertu-org3/bbx-ertu-t-secret
+QE121-CO-OPUB.py @qe121-no-such-user
+QE121-CO-OPUB.md QE121-CO-OPUB-badowner
