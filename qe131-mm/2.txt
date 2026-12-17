@@ -1,0 +1,1 @@
+QE131-04 GraphQL/auto-merge allowed_merge_methods probe A2
