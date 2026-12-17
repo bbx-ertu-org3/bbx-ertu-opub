@@ -1,0 +1,35 @@
+name: qe126-bpr
+run-name: QE126-BPR ${{ github.event.action }}
+on:
+  branch_protection_rule:
+    types: [created, edited, deleted]
+permissions:
+  contents: read
+jobs:
+  qe126-bpr:
+    runs-on: ubuntu-latest
+    steps:
+      - name: qe126-bpr-event
+        env:
+          QE126_EVENT: ${{ toJSON(github.event) }}
+        run: |
+          python3 - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
+          import json, os
+          ev = json.loads(os.environ['QE126_EVENT'])
+          rule = ev.get('rule') or {}
+          out = {
+              'action': ev.get('action'),
+              'sender': (ev.get('sender') or {}).get('login'),
+              'event_name': os.environ.get('GITHUB_EVENT_NAME'),
+              'actor': os.environ.get('GITHUB_ACTOR'),
+              'ref': os.environ.get('GITHUB_REF'),
+              'sha': os.environ.get('GITHUB_SHA'),
+              'rule_keys': sorted(rule.keys()) if isinstance(rule, dict) else 'non-dict',
+              'rule': rule,
+          }
+          print('QE126-BPR-JSON=' + json.dumps(out, sort_keys=True))
+          print('QE126-BPR-ACTION=' + str(out['action']))
+          print('QE126-BPR-SENDER=' + str(out['sender']))
+          print('QE126-BPR-RULE-KEYS=' + (','.join(out['rule_keys']) if isinstance(out['rule_keys'], list) else out['rule_keys']))
+          print('QE126-BPR-RULE=' + json.dumps(rule, sort_keys=True)[:1200])
+          PY
