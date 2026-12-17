@@ -1,0 +1,13 @@
+changelog:
+  exclude:
+    labels:
+      - qe125-exclude
+    authors:
+      - diablo31
+  categories:
+    - title: "QE125 <b>x</b> Primary"
+      labels:
+        - qe125-cat1
+    - title: "QE125 Other Changes"
+      labels:
+        - "*"
