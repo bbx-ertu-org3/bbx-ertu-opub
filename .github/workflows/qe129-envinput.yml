@@ -1,0 +1,19 @@
+name: QE129-ENVINPUT
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        type: environment
+        required: true
+
+jobs:
+  envinput:
+    runs-on: ubuntu-latest
+    environment: "${{ inputs.target }}"
+    steps:
+      - name: trace
+        run: |
+          echo "QE129-ENVINPUT-JOB-RAN"
+          echo "inputs.target=${{ inputs.target }}"
+          echo "event.inputs.target=${{ github.event.inputs.target }}"
+          echo "ref=${{ github.ref }} ref_type=${{ github.ref_type }}"
