@@ -1,0 +1,4 @@
+* @bbx-ertu-org3/bbx-ertu-t-secret
+/qe127-own-secret.txt @bbx-ertu-org3/bbx-ertu-t-secret
+/qe127-own-visible.txt @bbx-ertu-org3/bbx-ertu-t-read
+/qe127-own-missing.txt @bbx-ertu-org3/qe127-no-such-team
