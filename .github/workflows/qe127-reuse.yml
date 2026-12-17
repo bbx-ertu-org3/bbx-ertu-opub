@@ -1,0 +1,17 @@
+name: QE127-REUSE
+on:
+  workflow_call:
+permissions:
+  contents: read
+jobs:
+  callee:
+    runs-on: ubuntu-latest
+    steps:
+      - name: QE127 callee vars probe
+        env:
+          QE127_VAL: ${{ vars.QE127_V }}
+        run: |
+          echo "QE127-REUSE repo=${{ github.repository }} event=${{ github.event_name }}"
+          echo "QE127-REUSE length=${#QE127_VAL}"
+          echo "QE127-REUSE sha256_8=$(printf %s "$QE127_VAL" | sha256sum | cut -c1-8)"
+          echo "QE127-REUSE-CALLED-OK"
