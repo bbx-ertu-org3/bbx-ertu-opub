@@ -1,0 +1,14 @@
+name: QE127-WAIT
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  wait:
+    runs-on: ubuntu-latest
+    environment: qe127-wait
+    steps:
+      - name: QE127 wait probe
+        run: |
+          echo "QE127-WAIT job started"
+          echo "QE127-WAIT-OK"
