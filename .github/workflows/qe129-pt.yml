@@ -1,0 +1,13 @@
+name: QE129-PT
+on:
+  workflow_dispatch:
+
+jobs:
+  pt:
+    runs-on: ubuntu-latest
+    environment: qe129-pt
+    steps:
+      - name: trace
+        run: |
+          echo "QE129-PT-JOB-RAN"
+          echo "ref=${{ github.ref }} ref_type=${{ github.ref_type }}"
