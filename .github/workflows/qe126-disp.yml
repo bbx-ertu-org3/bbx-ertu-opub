@@ -1,0 +1,30 @@
+name: qe126-disp
+run-name: QE126-DISP ${{ github.event.action }} ${{ github.event.client_payload.qe126 }}
+on:
+  repository_dispatch:
+    types: [qe126_a]
+permissions:
+  contents: read
+jobs:
+  qe126-disp:
+    runs-on: ubuntu-latest
+    steps:
+      - name: qe126-disp-event
+        env:
+          QE126_ACTION: ${{ github.event.action }}
+          QE126_PAYLOAD: ${{ github.event.client_payload.qe126 }}
+          QE126_PAYLOAD_JSON: ${{ toJSON(github.event.client_payload) }}
+        run: |
+          S="$GITHUB_STEP_SUMMARY"
+          KEYS=$(printf '%s' "$QE126_PAYLOAD_JSON" | python3 -c 'import json,sys; print(",".join(sorted(json.load(sys.stdin).keys())))')
+          echo "QE126-DISP-ACTION=$QE126_ACTION"
+          echo "QE126-DISP-PAYLOAD=$QE126_PAYLOAD"
+          echo "QE126-DISP-KEYS=$KEYS"
+          echo "QE126-DISP-PAYLOAD-JSON=$QE126_PAYLOAD_JSON"
+          echo "QE126-DISP-EVENT=${{ github.event_name }}"
+          echo "QE126-DISP-ACTOR=${{ github.actor }}"
+          echo "QE126-DISP-REF=${{ github.ref }}"
+          echo "QE126-DISP-SHA=${{ github.sha }}"
+          echo "QE126-DISP-ACTION=$QE126_ACTION" >> "$S"
+          echo "QE126-DISP-PAYLOAD=$QE126_PAYLOAD" >> "$S"
+          echo "QE126-DISP-KEYS=$KEYS" >> "$S"
