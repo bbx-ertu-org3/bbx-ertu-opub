@@ -1,8 +1,0 @@
-name: QE127-CALLER
-on:
-  workflow_dispatch:
-permissions:
-  contents: read
-jobs:
-  call-callee:
-    uses: bbx-ertu-org3/bbx-ertu-op2/.github/workflows/qe127-reuse.yml@main
