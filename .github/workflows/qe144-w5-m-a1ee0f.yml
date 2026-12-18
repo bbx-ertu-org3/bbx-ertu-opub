@@ -1,7 +1,0 @@
-name: QE144 W w5-m-a1ee0f
-on: workflow_dispatch
-jobs:
-  j:
-    runs-on: ubuntu-latest
-    steps:
-      - run: echo QE144-W-w5-m-a1ee0f
