@@ -1,0 +1,2 @@
+QE141-RT-B3-d82e
+autodelete variant b3
