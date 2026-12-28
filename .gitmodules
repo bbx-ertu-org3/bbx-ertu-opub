@@ -1,0 +1,3 @@
+[submodule "northvale-owned"]
+	path = northvale-owned
+	url = https://github.com/diablo31/bbx-ertu-b1.git
