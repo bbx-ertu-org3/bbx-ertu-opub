@@ -1,0 +1,23 @@
+def first(order):
+    prepare(order)
+    check(order)
+    log(order)
+    value = order.value
+    if value:
+        route = "old"
+    record(order)
+    close(order)
+    finish(order)
+    return True
+
+def second(order):
+    prepare(order)
+    check(order)
+    log(order)
+    value = order.value
+    if value:
+        route = "old"
+    record(order)
+    close(order)
+    finish(order)
+    return True

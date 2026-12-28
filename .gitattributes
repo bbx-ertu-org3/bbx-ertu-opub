@@ -1,0 +1,2 @@
+*.lock -diff
+*.gen linguist-generated=true
