@@ -4,7 +4,7 @@ def first(order):
     log(order)
     value = order.value
     if value:
-        route = "new"
+        route = "old"
     record(order)
     close(order)
     finish(order)
@@ -16,7 +16,7 @@ def second(order):
     log(order)
     value = order.value
     if value:
-        route = "old"
+        route = "new"
     record(order)
     close(order)
     finish(order)
