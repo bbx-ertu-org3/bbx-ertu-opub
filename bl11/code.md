@@ -1,5 +1,5 @@
 line one
 line two
 line three
-line four
+line four changed by stale suggestion
 line five
